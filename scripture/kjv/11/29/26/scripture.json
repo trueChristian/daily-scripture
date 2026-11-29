@@ -1,0 +1,17 @@
+{
+  "book": "John",
+  "chapter": "5",
+  "date": "Sunday 29-November, 2026",
+  "getbible": "https://getbible.life/kjv/John/5/44",
+  "name": "John 5:44",
+  "scripture": [
+    {
+      "nr": "44",
+      "text": "How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?"
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "44",
+  "version": "kjv"
+}
