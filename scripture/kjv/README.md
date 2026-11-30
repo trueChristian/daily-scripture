@@ -1,5 +1,5 @@
-**John 5:44**
+**Obadiah 1:18**
 
-44 How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?
+18 And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it.
 
-[Sunday 29-November, 2026](https://getbible.life/kjv/John/5/44)
+[Monday 30-November, 2026](https://getbible.life/kjv/Obadiah/1/18)

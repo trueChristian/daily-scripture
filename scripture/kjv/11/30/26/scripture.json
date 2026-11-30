@@ -1,0 +1,17 @@
+{
+  "book": "Obadiah",
+  "chapter": "1",
+  "date": "Monday 30-November, 2026",
+  "getbible": "https://getbible.life/kjv/Obadiah/1/18",
+  "name": "Obadiah 1:18",
+  "scripture": [
+    {
+      "nr": "18",
+      "text": "And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau for stubble, and they shall kindle in them, and devour them; and there shall not be any remaining of the house of Esau; for the Lord hath spoken it."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "18",
+  "version": "kjv"
+}
