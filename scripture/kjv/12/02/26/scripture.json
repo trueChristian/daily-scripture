@@ -1,0 +1,17 @@
+{
+  "book": "Psalms",
+  "chapter": "17",
+  "date": "Wednesday 02-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/17/5",
+  "name": "Psalms 17:5",
+  "scripture": [
+    {
+      "nr": "5",
+      "text": "Hold up my goings in thy paths, that my footsteps slip not."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "5",
+  "version": "kjv"
+}
