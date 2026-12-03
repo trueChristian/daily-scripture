@@ -1,5 +1,5 @@
-**Psalms 17:5**
+**Proverbs 3:35**
 
-5 Hold up my goings in thy paths, that my footsteps slip not.
+35 The wise shall inherit glory: but shame shall be the promotion of fools.
 
-[Wednesday 02-December, 2026](https://getbible.life/kjv/Psalms/17/5)
+[Thursday 03-December, 2026](https://getbible.life/kjv/Proverbs/3/35)
