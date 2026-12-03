@@ -1,19 +1,17 @@
 name: "Load Today's Scripture!"
 
 on:
-  # Run once per day at 22:07 UTC
   schedule:
-    - cron: '7 22 * * *'
-
-  # Allow manual execution
+    - cron: '0 3 * * *'
+      timezone: 'Africa/Windhoek'
   workflow_dispatch:
 
 jobs:
   load-daily-scripture:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
 
     steps:
-      - name: Setup gitHub User Details
+      - name: Set up Git identity, signing, and SSH
         uses: octoleo/git-user@v2
         with:
           gpg-key: ${{ secrets.GPG_KEY }}
@@ -23,12 +21,9 @@ jobs:
           git-user: ${{ secrets.GIT_USER }}
           git-email: ${{ secrets.GIT_EMAIL }}
 
-      - name: Clone Master Repository
-        run: |
-          /bin/git clone git@github.com:trueChristian/daily-scripture.git daily_scripture
+      - name: Clone daily-scripture
+        run: git clone --depth 1 git@github.com:trueChristian/daily-scripture.git daily_scripture
 
-      - name: Build the Daily Scripture
-        run: |
-          cd daily_scripture
-          /bin/bash ./src/today.sh
-
+      - name: Build and publish today's scripture
+        working-directory: daily_scripture
+        run: bash -e ./src/today.sh
