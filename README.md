@@ -1,5 +1,5 @@
-**Proverbs 3:35**
+**Hosea 8:14**
 
-35 The wise shall inherit glory: but shame shall be the promotion of fools.
+14 For Israel hath forgotten his Maker, and buildeth temples; and Judah hath multiplied fenced cities: but I will send a fire upon his cities, and it shall devour the palaces thereof.
 
-[Thursday 03-December, 2026](https://getbible.life/kjv/Proverbs/3/35)
+[Friday 04-December, 2026](https://getbible.life/kjv/Hosea/8/14)
