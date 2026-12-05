@@ -1,17 +1,29 @@
 {
-  "book": "Hosea",
-  "chapter": "8",
-  "date": "Friday 04-December, 2026",
-  "getbible": "https://getbible.life/kjv/Hosea/8/14",
-  "name": "Hosea 8:14",
+  "book": "1 Samuel",
+  "chapter": "1",
+  "date": "Saturday 05-December, 2026",
+  "getbible": "https://getbible.life/kjv/1 Samuel/1/14-17",
+  "name": "1 Samuel 1:14-17",
   "scripture": [
     {
       "nr": "14",
-      "text": "For Israel hath forgotten his Maker, and buildeth temples; and Judah hath multiplied fenced cities: but I will send a fire upon his cities, and it shall devour the palaces thereof."
+      "text": "And Eli said unto her, How long wilt thou be drunken? put away thy wine from thee."
+    },
+    {
+      "nr": "15",
+      "text": "And Hannah answered and said, No, my lord, I am a woman of a sorrowful spirit: I have drunk neither wine nor strong drink, but have poured out my soul before the Lord."
+    },
+    {
+      "nr": "16",
+      "text": "Count not thine handmaid for a daughter of Belial: for out of the abundance of my complaint and grief have I spoken hitherto."
+    },
+    {
+      "nr": "17",
+      "text": "Then Eli answered and said, Go in peace: and the God of Israel grant thee thy petition that thou hast asked of him."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "14",
+  "verse": "14-17",
   "version": "kjv"
 }
