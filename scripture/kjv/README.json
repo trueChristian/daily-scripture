@@ -1,17 +1,25 @@
 {
-  "book": "Psalms",
-  "chapter": "115",
-  "date": "Sunday 06-December, 2026",
-  "getbible": "https://getbible.life/kjv/Psalms/115/14",
-  "name": "Psalms 115:14",
+  "book": "Isaiah",
+  "chapter": "49",
+  "date": "Monday 07-December, 2026",
+  "getbible": "https://getbible.life/kjv/Isaiah/49/14-16",
+  "name": "Isaiah 49:14-16",
   "scripture": [
     {
       "nr": "14",
-      "text": "The Lord shall increase you more and more, you and your children."
+      "text": "But Zion said, The Lord hath forsaken me, and my Lord hath forgotten me."
+    },
+    {
+      "nr": "15",
+      "text": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee."
+    },
+    {
+      "nr": "16",
+      "text": "Behold, I have graven thee upon the palms of my hands; thy walls are continually before me."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "14",
+  "verse": "14-16",
   "version": "kjv"
 }
