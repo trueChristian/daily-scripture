@@ -1,25 +1,17 @@
 {
-  "book": "Isaiah",
-  "chapter": "49",
-  "date": "Monday 07-December, 2026",
-  "getbible": "https://getbible.life/kjv/Isaiah/49/14-16",
-  "name": "Isaiah 49:14-16",
+  "book": "Proverbs",
+  "chapter": "20",
+  "date": "Tuesday 08-December, 2026",
+  "getbible": "https://getbible.life/kjv/Proverbs/20/9",
+  "name": "Proverbs 20:9",
   "scripture": [
     {
-      "nr": "14",
-      "text": "But Zion said, The Lord hath forsaken me, and my Lord hath forgotten me."
-    },
-    {
-      "nr": "15",
-      "text": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee."
-    },
-    {
-      "nr": "16",
-      "text": "Behold, I have graven thee upon the palms of my hands; thy walls are continually before me."
+      "nr": "9",
+      "text": "Who can say, I have made my heart clean, I am pure from my sin?"
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "14-16",
+  "verse": "9",
   "version": "kjv"
 }
