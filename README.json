@@ -1,17 +1,17 @@
 {
-  "book": "Proverbs",
-  "chapter": "20",
-  "date": "Tuesday 08-December, 2026",
-  "getbible": "https://getbible.life/kjv/Proverbs/20/9",
-  "name": "Proverbs 20:9",
+  "book": "Romans",
+  "chapter": "5",
+  "date": "Wednesday 09-December, 2026",
+  "getbible": "https://getbible.life/kjv/Romans/5/8",
+  "name": "Romans 5:8",
   "scripture": [
     {
-      "nr": "9",
-      "text": "Who can say, I have made my heart clean, I am pure from my sin?"
+      "nr": "8",
+      "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "9",
+  "verse": "8",
   "version": "kjv"
 }

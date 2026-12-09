@@ -1,5 +1,5 @@
-**Proverbs 20:9**
+**Romans 5:8**
 
-9 Who can say, I have made my heart clean, I am pure from my sin?
+8 But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
 
-[Tuesday 08-December, 2026](https://getbible.life/kjv/Proverbs/20/9)
+[Wednesday 09-December, 2026](https://getbible.life/kjv/Romans/5/8)
