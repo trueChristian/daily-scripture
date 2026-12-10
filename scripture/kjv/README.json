@@ -1,17 +1,21 @@
 {
-  "book": "Romans",
-  "chapter": "5",
-  "date": "Wednesday 09-December, 2026",
-  "getbible": "https://getbible.life/kjv/Romans/5/8",
-  "name": "Romans 5:8",
+  "book": "2 Corinthians",
+  "chapter": "2",
+  "date": "Thursday 10-December, 2026",
+  "getbible": "https://getbible.life/kjv/2 Corinthians/2/15-16",
+  "name": "2 Corinthians 2:15-16",
   "scripture": [
     {
-      "nr": "8",
-      "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
+      "nr": "15",
+      "text": "For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:"
+    },
+    {
+      "nr": "16",
+      "text": "To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?"
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "8",
+  "verse": "15-16",
   "version": "kjv"
 }

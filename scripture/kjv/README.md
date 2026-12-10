@@ -1,5 +1,5 @@
-**Romans 5:8**
+**2 Corinthians 2:15-16**
 
-8 But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
+15 For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish: 16 To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?
 
-[Wednesday 09-December, 2026](https://getbible.life/kjv/Romans/5/8)
+[Thursday 10-December, 2026](https://getbible.life/kjv/2%20Corinthians/2/15-16)
