@@ -1,0 +1,17 @@
+{
+  "book": "Psalms",
+  "chapter": "138",
+  "date": "Friday 11-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/138/3",
+  "name": "Psalms 138:3",
+  "scripture": [
+    {
+      "nr": "3",
+      "text": "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "3",
+  "version": "kjv"
+}

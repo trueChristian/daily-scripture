@@ -1,21 +1,17 @@
 {
-  "book": "2 Corinthians",
-  "chapter": "2",
-  "date": "Thursday 10-December, 2026",
-  "getbible": "https://getbible.life/kjv/2 Corinthians/2/15-16",
-  "name": "2 Corinthians 2:15-16",
+  "book": "Psalms",
+  "chapter": "138",
+  "date": "Friday 11-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/138/3",
+  "name": "Psalms 138:3",
   "scripture": [
     {
-      "nr": "15",
-      "text": "For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:"
-    },
-    {
-      "nr": "16",
-      "text": "To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?"
+      "nr": "3",
+      "text": "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "15-16",
+  "verse": "3",
   "version": "kjv"
 }
