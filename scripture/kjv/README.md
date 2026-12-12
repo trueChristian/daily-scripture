@@ -1,5 +1,5 @@
-**Psalms 138:3**
+**Judges 5:18**
 
-3 In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul.
+18 Zebulun and Naphtali were a people that jeoparded their lives unto the death in the high places of the field.
 
-[Friday 11-December, 2026](https://getbible.life/kjv/Psalms/138/3)
+[Saturday 12-December, 2026](https://getbible.life/kjv/Judges/5/18)

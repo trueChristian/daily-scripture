@@ -1,17 +1,17 @@
 {
-  "book": "Psalms",
-  "chapter": "138",
-  "date": "Friday 11-December, 2026",
-  "getbible": "https://getbible.life/kjv/Psalms/138/3",
-  "name": "Psalms 138:3",
+  "book": "Judges",
+  "chapter": "5",
+  "date": "Saturday 12-December, 2026",
+  "getbible": "https://getbible.life/kjv/Judges/5/18",
+  "name": "Judges 5:18",
   "scripture": [
     {
-      "nr": "3",
-      "text": "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul."
+      "nr": "18",
+      "text": "Zebulun and Naphtali were a people that jeoparded their lives unto the death in the high places of the field."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "3",
+  "verse": "18",
   "version": "kjv"
 }

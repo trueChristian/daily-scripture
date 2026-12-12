@@ -1,0 +1,17 @@
+{
+  "book": "Judges",
+  "chapter": "5",
+  "date": "Saturday 12-December, 2026",
+  "getbible": "https://getbible.life/kjv/Judges/5/18",
+  "name": "Judges 5:18",
+  "scripture": [
+    {
+      "nr": "18",
+      "text": "Zebulun and Naphtali were a people that jeoparded their lives unto the death in the high places of the field."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "18",
+  "version": "kjv"
+}
