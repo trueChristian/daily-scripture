@@ -1,5 +1,5 @@
-**Judges 5:18**
+**Proverbs 27:6**
 
-18 Zebulun and Naphtali were a people that jeoparded their lives unto the death in the high places of the field.
+6 Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.
 
-[Saturday 12-December, 2026](https://getbible.life/kjv/Judges/5/18)
+[Sunday 13-December, 2026](https://getbible.life/kjv/Proverbs/27/6)
