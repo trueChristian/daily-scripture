@@ -1,0 +1,17 @@
+{
+  "book": "Hebrews",
+  "chapter": "13",
+  "date": "Monday 14-December, 2026",
+  "getbible": "https://getbible.life/kjv/Hebrews/13/2",
+  "name": "Hebrews 13:2",
+  "scripture": [
+    {
+      "nr": "2",
+      "text": "Be not forgetful to entertain strangers: for thereby some have entertained angels unawares."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "2",
+  "version": "kjv"
+}

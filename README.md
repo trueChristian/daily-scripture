@@ -1,5 +1,5 @@
-**Proverbs 27:6**
+**Hebrews 13:2**
 
-6 Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.
+2 Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
 
-[Sunday 13-December, 2026](https://getbible.life/kjv/Proverbs/27/6)
+[Monday 14-December, 2026](https://getbible.life/kjv/Hebrews/13/2)
