@@ -1,9 +1,6 @@
 name: "Load Today's Scripture!"
 
 on:
-  schedule:
-    - cron: '0 3 * * *'
-      timezone: 'Africa/Windhoek'
   workflow_dispatch:
 
 jobs:
