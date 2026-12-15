@@ -1,0 +1,17 @@
+{
+  "book": "Psalms",
+  "chapter": "37",
+  "date": "Tuesday 15-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/37/4",
+  "name": "Psalms 37:4",
+  "scripture": [
+    {
+      "nr": "4",
+      "text": "Delight thyself also in the Lord; and he shall give thee the desires of thine heart."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "4",
+  "version": "kjv"
+}

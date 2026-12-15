@@ -1,5 +1,5 @@
-**Hebrews 13:2**
+**Psalms 37:4**
 
-2 Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
+4 Delight thyself also in the Lord; and he shall give thee the desires of thine heart.
 
-[Monday 14-December, 2026](https://getbible.life/kjv/Hebrews/13/2)
+[Tuesday 15-December, 2026](https://getbible.life/kjv/Psalms/37/4)
