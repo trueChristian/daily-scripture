@@ -1,0 +1,17 @@
+{
+  "book": "Daniel",
+  "chapter": "4",
+  "date": "Thursday 17-December, 2026",
+  "getbible": "https://getbible.life/kjv/Daniel/4/26",
+  "name": "Daniel 4:26",
+  "scripture": [
+    {
+      "nr": "26",
+      "text": "And whereas they commanded to leave the stump of the tree roots; thy kingdom shall be sure unto thee, after that thou shalt have known that the heavens do rule."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "26",
+  "version": "kjv"
+}
