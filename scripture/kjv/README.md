@@ -1,5 +1,5 @@
-**Daniel 4:26**
+**John 11:3**
 
-26 And whereas they commanded to leave the stump of the tree roots; thy kingdom shall be sure unto thee, after that thou shalt have known that the heavens do rule.
+3 Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick.
 
-[Thursday 17-December, 2026](https://getbible.life/kjv/Daniel/4/26)
+[Friday 18-December, 2026](https://getbible.life/kjv/John/11/3)

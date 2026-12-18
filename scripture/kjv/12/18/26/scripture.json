@@ -1,0 +1,17 @@
+{
+  "book": "John",
+  "chapter": "11",
+  "date": "Friday 18-December, 2026",
+  "getbible": "https://getbible.life/kjv/John/11/3",
+  "name": "John 11:3",
+  "scripture": [
+    {
+      "nr": "3",
+      "text": "Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "3",
+  "version": "kjv"
+}

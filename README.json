@@ -1,17 +1,17 @@
 {
-  "book": "Daniel",
-  "chapter": "4",
-  "date": "Thursday 17-December, 2026",
-  "getbible": "https://getbible.life/kjv/Daniel/4/26",
-  "name": "Daniel 4:26",
+  "book": "John",
+  "chapter": "11",
+  "date": "Friday 18-December, 2026",
+  "getbible": "https://getbible.life/kjv/John/11/3",
+  "name": "John 11:3",
   "scripture": [
     {
-      "nr": "26",
-      "text": "And whereas they commanded to leave the stump of the tree roots; thy kingdom shall be sure unto thee, after that thou shalt have known that the heavens do rule."
+      "nr": "3",
+      "text": "Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "26",
+  "verse": "3",
   "version": "kjv"
 }
