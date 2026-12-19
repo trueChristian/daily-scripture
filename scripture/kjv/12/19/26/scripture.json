@@ -1,0 +1,33 @@
+{
+  "book": "Luke",
+  "chapter": "18",
+  "date": "Saturday 19-December, 2026",
+  "getbible": "https://getbible.life/kjv/Luke/18/9-13",
+  "name": "Luke 18:9-13",
+  "scripture": [
+    {
+      "nr": "9",
+      "text": "And he spake this parable unto certain which trusted in themselves that they were righteous, and despised others:"
+    },
+    {
+      "nr": "10",
+      "text": "Two men went up into the temple to pray; the one a Pharisee, and the other a publican."
+    },
+    {
+      "nr": "11",
+      "text": "The Pharisee stood and prayed thus with himself, God, I thank thee, that I am not as other men are, extortioners, unjust, adulterers, or even as this publican."
+    },
+    {
+      "nr": "12",
+      "text": "I fast twice in the week, I give tithes of all that I possess."
+    },
+    {
+      "nr": "13",
+      "text": "And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "9-13",
+  "version": "kjv"
+}
