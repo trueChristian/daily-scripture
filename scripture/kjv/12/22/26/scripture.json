@@ -1,0 +1,17 @@
+{
+  "book": "Psalms",
+  "chapter": "17",
+  "date": "Tuesday 22-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/17/8",
+  "name": "Psalms 17:8",
+  "scripture": [
+    {
+      "nr": "8",
+      "text": "Keep me as the apple of the eye, hide me under the shadow of thy wings,"
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "8",
+  "version": "kjv"
+}
