@@ -1,5 +1,5 @@
-**Psalms 17:8**
+**Proverbs 19:15**
 
-8 Keep me as the apple of the eye, hide me under the shadow of thy wings,
+15 Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger.
 
-[Tuesday 22-December, 2026](https://getbible.life/kjv/Psalms/17/8)
+[Wednesday 23-December, 2026](https://getbible.life/kjv/Proverbs/19/15)
