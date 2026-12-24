@@ -1,0 +1,17 @@
+{
+  "book": "1 Peter",
+  "chapter": "4",
+  "date": "Thursday 24-December, 2026",
+  "getbible": "https://getbible.life/kjv/1 Peter/4/9",
+  "name": "1 Peter 4:9",
+  "scripture": [
+    {
+      "nr": "9",
+      "text": "Use hospitality one to another without grudging."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "9",
+  "version": "kjv"
+}

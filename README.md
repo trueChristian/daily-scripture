@@ -1,5 +1,5 @@
-**Proverbs 19:15**
+**1 Peter 4:9**
 
-15 Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger.
+9 Use hospitality one to another without grudging.
 
-[Wednesday 23-December, 2026](https://getbible.life/kjv/Proverbs/19/15)
+[Thursday 24-December, 2026](https://getbible.life/kjv/1%20Peter/4/9)
