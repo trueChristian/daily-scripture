@@ -1,5 +1,5 @@
-**1 Peter 4:9**
+**1 Timothy 1:5-6**
 
-9 Use hospitality one to another without grudging.
+5 Now the end of the commandment is charity out of a pure heart, and of a good conscience, and of faith unfeigned: 6 From which some having swerved have turned aside unto vain jangling;
 
-[Thursday 24-December, 2026](https://getbible.life/kjv/1%20Peter/4/9)
+[Friday 25-December, 2026](https://getbible.life/kjv/1%20Timothy/1/5-6)
