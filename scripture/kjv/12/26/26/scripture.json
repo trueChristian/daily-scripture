@@ -1,0 +1,17 @@
+{
+  "book": "Psalms",
+  "chapter": "87",
+  "date": "Saturday 26-December, 2026",
+  "getbible": "https://getbible.life/kjv/Psalms/87/7",
+  "name": "Psalms 87:7",
+  "scripture": [
+    {
+      "nr": "7",
+      "text": "As well the singers as the players on instruments shall be there: all my springs are in thee."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "7",
+  "version": "kjv"
+}
