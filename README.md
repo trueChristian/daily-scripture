@@ -1,5 +1,5 @@
-**Psalms 87:7**
+**John 14:12**
 
-7 As well the singers as the players on instruments shall be there: all my springs are in thee.
+12 Verily, verily, I say unto you, He that believeth on me, the works that I do shall he do also; and greater works than these shall he do; because I go unto my Father.
 
-[Saturday 26-December, 2026](https://getbible.life/kjv/Psalms/87/7)
+[Sunday 27-December, 2026](https://getbible.life/kjv/John/14/12)
