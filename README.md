@@ -1,5 +1,5 @@
-**John 14:12**
+**1 Peter 2:25**
 
-12 Verily, verily, I say unto you, He that believeth on me, the works that I do shall he do also; and greater works than these shall he do; because I go unto my Father.
+25 For ye were as sheep going astray; but are now returned unto the Shepherd and Bishop of your souls.
 
-[Sunday 27-December, 2026](https://getbible.life/kjv/John/14/12)
+[Monday 28-December, 2026](https://getbible.life/kjv/1%20Peter/2/25)
