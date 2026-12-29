@@ -1,0 +1,25 @@
+{
+  "book": "Matthew",
+  "chapter": "27",
+  "date": "Tuesday 29-December, 2026",
+  "getbible": "https://getbible.life/kjv/Matthew/27/12-14",
+  "name": "Matthew 27:12-14",
+  "scripture": [
+    {
+      "nr": "12",
+      "text": "And when he was accused of the chief priests and elders, he answered nothing."
+    },
+    {
+      "nr": "13",
+      "text": "Then said Pilate unto him, Hearest thou not how many things they witness against thee?"
+    },
+    {
+      "nr": "14",
+      "text": "And he answered him to never a word; insomuch that the governor marvelled greatly."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "12-14",
+  "version": "kjv"
+}
