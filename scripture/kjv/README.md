@@ -1,5 +1,5 @@
-**Matthew 27:12-14**
+**Daniel 7:18**
 
-12 And when he was accused of the chief priests and elders, he answered nothing. 13 Then said Pilate unto him, Hearest thou not how many things they witness against thee? 14 And he answered him to never a word; insomuch that the governor marvelled greatly.
+18 But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
-[Tuesday 29-December, 2026](https://getbible.life/kjv/Matthew/27/12-14)
+[Wednesday 30-December, 2026](https://getbible.life/kjv/Daniel/7/18)

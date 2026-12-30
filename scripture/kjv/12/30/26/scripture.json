@@ -1,0 +1,17 @@
+{
+  "book": "Daniel",
+  "chapter": "7",
+  "date": "Wednesday 30-December, 2026",
+  "getbible": "https://getbible.life/kjv/Daniel/7/18",
+  "name": "Daniel 7:18",
+  "scripture": [
+    {
+      "nr": "18",
+      "text": "But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever."
+    }
+  ],
+  "source": "https://git.vdm.dev/christian/daily-scripture",
+  "telegram": "daily_scripture",
+  "verse": "18",
+  "version": "kjv"
+}
