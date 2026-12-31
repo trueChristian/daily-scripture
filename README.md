@@ -1,5 +1,5 @@
-**Daniel 7:18**
+**Exodus 20:17**
 
-18 But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
+17 Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.
 
-[Wednesday 30-December, 2026](https://getbible.life/kjv/Daniel/7/18)
+[Thursday 31-December, 2026](https://getbible.life/kjv/Exodus/20/17)

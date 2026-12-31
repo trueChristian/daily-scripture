@@ -1,17 +1,17 @@
 {
-  "book": "Daniel",
-  "chapter": "7",
-  "date": "Wednesday 30-December, 2026",
-  "getbible": "https://getbible.life/kjv/Daniel/7/18",
-  "name": "Daniel 7:18",
+  "book": "Exodus",
+  "chapter": "20",
+  "date": "Thursday 31-December, 2026",
+  "getbible": "https://getbible.life/kjv/Exodus/20/17",
+  "name": "Exodus 20:17",
   "scripture": [
     {
-      "nr": "18",
-      "text": "But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever."
+      "nr": "17",
+      "text": "Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s."
     }
   ],
   "source": "https://git.vdm.dev/christian/daily-scripture",
   "telegram": "daily_scripture",
-  "verse": "18",
+  "verse": "17",
   "version": "kjv"
 }
