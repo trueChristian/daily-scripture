@@ -1,5 +1,5 @@
-**Exodus 20:17**
+**1 Thessalonians 4:1**
 
-17 Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.
+1 Furthermore then we beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more.
 
-[Thursday 31-December, 2026](https://getbible.life/kjv/Exodus/20/17)
+[Friday 01-January, 2027](https://getbible.life/kjv/1%20Thessalonians/4/1)
