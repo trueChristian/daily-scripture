@@ -1,5 +1,5 @@
-**1 Thessalonians 4:1**
+**Ephesians 4:11-13**
 
-1 Furthermore then we beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more.
+11 And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; 12 For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: 13 Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:
 
-[Friday 01-January, 2027](https://getbible.life/kjv/1%20Thessalonians/4/1)
+[Saturday 02-January, 2027](https://getbible.life/kjv/Ephesians/4/11-13)
